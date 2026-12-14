@@ -10,9 +10,9 @@ SetPackageInfo( rec(
 
 PackageName := "NConvex",
 Subtitle := "A Gap package to perform polyhedral computations",
-Version := "2025.12-02",
-Date := "2025-12-24",
-Date := "2025-12-24",
+Version := "2026.12-01",
+Date := "2026-12-14",
+Date := "2026-12-14",
 License := "GPL-2.0-or-later",
 
 Persons := [
