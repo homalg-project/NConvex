@@ -3,7 +3,7 @@
 set -e
 
 # get GPG key
-curl -O https://keybase.io/codecovsecurity/pgp_keys.asc
+curl -O https://keybase.io/codecovsecops/pgp_keys.asc
 # verify fingerprint
 if ! gpg --import --import-options show-only --with-fingerprint pgp_keys.asc | grep "2703 4E7F DB85 0E0B BC2C  62FF 806B B28A ED77 9869"; then
     echo "Downloaded GPG key has wrong fingerprint"
