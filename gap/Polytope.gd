@@ -178,7 +178,7 @@ DeclareAttribute( "FVector", IsPolytope );
 #! @Arguments P 
 #! @Returns a true or false
 #! @Description  
-#! Returns whether the polytope empty or not
+#! Returns whether the polytope is empty or not
 DeclareProperty( "IsEmpty",
                  IsPolytope );
 
@@ -188,7 +188,7 @@ DeclareProperty( "IsNotEmpty",
 #! @Arguments P 
 #! @Returns a true or false
 #! @Description  
-#! Returns whether the polytope is lattice polytope or not.
+#! Returns whether the polytope is a lattice polytope or not.
 DeclareProperty( "IsLatticePolytope",
                  IsPolytope );
 #! @Arguments P 
@@ -215,7 +215,7 @@ DeclareProperty( "IsSimplicial",
 #! @Arguments P 
 #! @Returns a true or false
 #! @Description  
-#! Returns whether the polytope is simplex polytope or not.
+#! Returns whether the polytope is a simplex polytope or not.
 DeclareProperty( "IsSimplexPolytope",
                  IsPolytope );
                  
@@ -232,7 +232,7 @@ DeclareProperty( "IsBounded",
 #! @Arguments P 
 #! @Returns a true or false
 #! @Description  
-#! Returns whether the polytope is reflexive or not, i.e., if its dual polytope is lattice
+#! Returns whether the polytope is reflexive or not, i.e., if its dual polytope is a lattice
 #! polytope.
 DeclareProperty( "IsReflexive", IsPolytope );
 
@@ -262,7 +262,7 @@ DeclareProperty( "IsTerminalFanoPolytope", IsPolytope );
 #! @Arguments P 
 #! @Returns a true or false
 #! @Description  
-#! Returns whether the polytope is smooth fano polytope or not, i.e, if the vertices in each facet form a basis for the containing lattice or not.
+#! Returns whether the polytope is a smooth fano polytope or not, i.e, if the vertices in each facet form a basis for the containing lattice or not.
 #! polytope.
 DeclareProperty( "IsSmoothFanoPolytope", IsPolytope );
 

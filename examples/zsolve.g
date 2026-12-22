@@ -2,7 +2,7 @@ LoadPackage( "NConvex" );
 
 #! @Chunk zsolve
 #! $\newline$
-#! To illustrate the using of this function, let us compute the integers solutions of the system:
+#! To illustrate the use of this function, let us compute the integer solutions of the system:
 #!  $\newline3x+5y=8\newline$
 #!  $4x-2y\geq 2\newline$
 #!  $ 3x+y\geq 3\newline$
