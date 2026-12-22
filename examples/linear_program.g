@@ -2,7 +2,7 @@ LoadPackage( "NConvex" );
 
 #! @Chunk linear_program
 #! $\newline$
-#! To illustrate the using of this operation, let us solve the linear program:
+#! To illustrate the use of this operation, let us solve the linear program:
 #! $\\P(x,y)= 1-2x+5y$, with $\newline$
 #! $100\leq x \leq 200 \newline$
 #! $80\leq y\leq 170 \newline$

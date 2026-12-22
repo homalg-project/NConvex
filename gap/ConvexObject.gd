@@ -25,7 +25,7 @@ DeclareRepresentation( "IsInternalConvexObjectRep",
 
 #! @Chapter Introduction
 #! The $\textbf{NConvex}$ package is a GAP package. Its aim is to carry out polyhedral constructions and computations, namely computing properties and attributes of cones, polyhedrons, polytopes and fans.
-#! Its has been written to provide the needed tools for the package \textbf{ToricVarieties}. All written as part of the homalg-project.
+#! It has been written to provide the needed tools for the package \textbf{ToricVarieties}. All written as part of the homalg-project.
 #! 
 #! @Section Installation
 #! @BeginLatexOnly
@@ -90,7 +90,7 @@ DeclareAttribute( "ContainingGrid",
 #! @Arguments obj 
 #! @Returns integer
 #! @Description  
-#! Returns the dimension of the covex object.
+#! Returns the dimension of the convex object.
 DeclareAttribute( "Dimension",
                   IsConvexObject );
 
@@ -104,5 +104,5 @@ DeclareProperty( "IsFullDimensional",
 #! @Arguments obj
 #! @Returns a point in the object
 #! @Description  
-#! Returns an interior point of the covex object.
+#! Returns an interior point of the convex object.
 DeclareAttribute( "InteriorPoint", IsConvexObject );

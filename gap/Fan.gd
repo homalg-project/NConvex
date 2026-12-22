@@ -16,7 +16,7 @@ DeclareCategory( "IsFan",
 #! @Arguments F
 #! @Returns a fan object
 #! @Description
-#! If the input <A>F</A> is fan then return <A>F</A>.
+#! If the input <A>F</A> is a fan then return <A>F</A>.
 DeclareOperation( "Fan",
                  [ IsFan ] );
 

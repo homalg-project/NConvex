@@ -189,7 +189,7 @@ DeclareAttribute( "GridGeneratedByCone", IsCone );
 #! @Arguments C
 #! @Returns a homalg module
 #! @Description
-#! Returns the homalg $\mathbb{Z}$-module that is presented by the matrix whose raws are the ray generators of the cone.
+#! Returns the homalg $\mathbb{Z}$-module that is presented by the matrix whose rows are the ray generators of the cone.
 DeclareAttribute( "FactorGrid",
                   IsCone );
 

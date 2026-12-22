@@ -131,7 +131,7 @@ PrimitiveCollections( F );
 #! A regular triangulation is such a fan, for which all cones are strictly convex.
 #! It is called a fine triangulation, iff all elements of $R$ are ray generators of this fan.
 #!
-#! Above we present two method which make this approach available in NConvex via the package TopcomInterface,
+#! Above we present two methods which make this approach available in NConvex via the package TopcomInterface,
 #! which in turn rests on the program Topcom. Consequently, these methods are only available if the
 #! package TopcomInterface is available. They compute either all of the fine and regular triangulations
 #! or merely just a single such triangulation.

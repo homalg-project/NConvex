@@ -75,7 +75,7 @@ DeclareAttribute( "ExternalCddPolyhedron",
 #! @Arguments P
 #! @Returns normaliz Object
 #! @Description  
-#! Converts the polyhedron to an normaliz object. The operations of NormalizInterface can then be applied
+#! Converts the polyhedron to a normaliz object. The operations of NormalizInterface can then be applied
 #! on this convex object.
 DeclareAttribute( "ExternalNmzPolyhedron",
                    IsPolyhedron );

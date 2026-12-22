@@ -12,7 +12,7 @@
 Introduction
 ------------
 The [NConvex](https://homalg-project.github.io/NConvex) package is a GAP package. Its aim is to carry out polyhedral constructions and computations, namely computing properties and attributes of
-cones, polyhedrons, polytopes and fans. Its has been written to provide the needed tools for the package [ToricVarieties](https://github.com/homalg-project/ToricVarieties_project/tree/master/ToricVarieties).
+cones, polyhedrons, polytopes and fans. It has been written to provide the needed tools for the package [ToricVarieties](https://github.com/homalg-project/ToricVarieties_project/tree/master/ToricVarieties).
 
 <!-- BEGIN FOOTER -->
 [html-img]: https://img.shields.io/badge/🔗%20HTML-stable-blue.svg
